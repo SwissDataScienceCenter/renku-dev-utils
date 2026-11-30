@@ -7,7 +7,24 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      go:
+      applies-to: version-updates
+      patterns:
+        - "*"
+      go-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
       interval: "weekly"
+    actions:
+      applies-to: version-updates
+      patterns:
+        - "*"
+    actions-security:
+      applies-to: security-updates
+      patterns:
+        - "*"
