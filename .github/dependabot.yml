@@ -9,9 +9,9 @@ updates:
       interval: "weekly"
     groups:
       go:
-      applies-to: version-updates
-      patterns:
-        - "*"
+        applies-to: version-updates
+        patterns:
+          - "*"
       go-security:
         applies-to: security-updates
         patterns:
@@ -20,11 +20,12 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
-    actions:
-      applies-to: version-updates
-      patterns:
-        - "*"
-    actions-security:
-      applies-to: security-updates
-      patterns:
-        - "*"
+    groups:
+      actions:
+        applies-to: version-updates
+        patterns:
+          - "*"
+      actions-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
